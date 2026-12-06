@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "I told my agent to stop making things up. It apologized, thanked me for the feedback, and cited the feedback.";
+  "I told my agent to stop making stuff up. It apologized, thanked me for the feedback, and cited the feedback.";
 
 // The gate: UTF-8 text of 1 to 280 characters, not only white space.
 const chars = [...line].length;
